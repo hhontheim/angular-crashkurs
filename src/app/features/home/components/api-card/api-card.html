@@ -1,0 +1,10 @@
+<button class="card" [routerLink]="route()">
+  <div class="card-icon">{{ icon() }}</div>
+  <h2 class="card-title">{{ title() }}</h2>
+  <p class="card-description">{{ description() }}</p>
+  <ul class="card-features">
+    @for (feature of features(); track feature) {
+      <li>{{ feature }}</li>
+    }
+  </ul>
+</button>

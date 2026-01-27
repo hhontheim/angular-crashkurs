@@ -1,0 +1,25 @@
+/* Beer Search Component Styles */
+
+/* Smooth transitions */
+input {
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus {
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Number input styling */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  opacity: 1;
+}
+
+/* Button hover effects */
+button {
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+button:active {
+  transform: scale(0.98);
+}

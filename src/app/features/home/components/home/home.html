@@ -1,0 +1,33 @@
+<div class="home-container">
+  <h1 class="home-title">Angular Learning - API Übersicht</h1>
+
+  <div class="cards-grid">
+    <app-api-card
+      title="Bier API"
+      description="Entdecke verschiedene Biersorten und Brauereien"
+      route="/beer-api"
+      icon="🍺"
+      [features]="[
+        'TOP10 Biere',
+        'TOP5 Biere',
+        'Finden Sie Brauereien in verschiedenen Regionen',
+        'Alle Biere aus Deutschland',
+        'Alle Brauereien in Deutschland'
+      ]"
+    />
+
+    <app-api-card
+      title="TextToImage"
+      description="Generiere Bilder aus Textbeschreibungen mit KI"
+      route="/text-to-image"
+      icon="🎨"
+      [features]="[
+        'Generate Images',
+        'Generate Ghibli Image',
+        'AI - Generate Image quick',
+        'Text to Image Generator Flux Free API',
+        'Generate Image pro'
+      ]"
+    />
+  </div>
+</div>
